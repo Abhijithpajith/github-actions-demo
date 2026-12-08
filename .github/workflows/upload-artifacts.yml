@@ -7,7 +7,7 @@ jobs:
     runs-on: Ubunti-latest
     steps: 
       - uses: actions/checkout@v4
-      - names: USe Node.js 
+      - name: Use Node.js 
         uses: actions/setup-node@v4
         with: 
           node-version: "24"
