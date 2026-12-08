@@ -4,7 +4,7 @@ on: [push]
 
 jobs: 
   build:
-    run-on: ubuntu
+    runs-on: ubuntu
   steps:
     - uses: actions/checkout@v4
     - name : Use Node.js
